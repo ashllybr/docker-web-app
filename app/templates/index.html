@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Docker Demo App</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            padding: 50px;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+        }
+        .container {
+            background: rgba(255,255,255,0.1);
+            padding: 40px;
+            border-radius: 15px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        h1 { font-size: 48px; }
+        .info { font-size: 20px; margin: 20px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🐳 Dockerized Application</h1>
+        <div class="info">
+            <p><strong>Container ID:</strong> {{ hostname }}</p>
+            <p><strong>Environment:</strong> {{ environment }}</p>
+            <p><strong>Status:</strong> Running in Docker Container</p>
+        </div>
+        <p>This application is running in a containerized environment!</p>
+    </div>
+</body>
+</html>

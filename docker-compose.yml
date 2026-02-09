@@ -1,0 +1,24 @@
+services:
+  web:
+    build: ./app
+    container_name: flask-app
+    environment:
+      - ENVIRONMENT=production
+    networks:
+      - app-network
+    restart: unless-stopped
+
+  nginx:
+    build: ./nginx
+    container_name: nginx-proxy
+    ports:
+      - "8080:80"
+    depends_on:
+      - web
+    networks:
+      - app-network
+    restart: unless-stopped
+
+networks:
+  app-network:
+    driver: bridge
