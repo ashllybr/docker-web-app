@@ -8,3 +8,19 @@ Multi-container application demonstrating Docker, Docker Compose, Flask, and NGI
 
 \## Architecture
 
+
+
+\## Screenshots
+
+
+
+\### Web Application
+
+!\[Application Screenshot](screenshots/app.png)
+
+
+
+\### Health Check
+
+!\[Health Check Screenshot](screenshots/health.png)
+
